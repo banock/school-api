@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn>=0.30
+# Base des fuseaux horaires (absente par défaut sous Windows)
+tzdata>=2024.1
+
+# Tests
+pytest>=8.0
+httpx2
